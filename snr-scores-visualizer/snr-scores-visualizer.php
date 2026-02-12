@@ -61,7 +61,7 @@ function snr_scores_shortcode($atts) {
         'show_values' => 'yes'
     ), $atts);
     
-    // Validate scores (must be between 1-10)
+    // Validate scores (must be between 0-10, where 0 means no score/hidden)
     $editorial = max(0, min(10, floatval($atts['editorial'])));
     $gai4 = max(0, min(10, floatval($atts['gai4'])));
     $pollpulse = max(0, min(10, floatval($atts['pollpulse'])));
@@ -123,8 +123,7 @@ add_shortcode('snr_scores', 'snr_scores_shortcode');
  * Plugin activation hook
  */
 function snr_scores_activate() {
-    // Flush rewrite rules on activation
-    flush_rewrite_rules();
+    // Nothing to do on activation
 }
 register_activation_hook(__FILE__, 'snr_scores_activate');
 
@@ -132,7 +131,6 @@ register_activation_hook(__FILE__, 'snr_scores_activate');
  * Plugin deactivation hook
  */
 function snr_scores_deactivate() {
-    // Flush rewrite rules on deactivation
-    flush_rewrite_rules();
+    // Nothing to do on deactivation
 }
 register_deactivation_hook(__FILE__, 'snr_scores_deactivate');

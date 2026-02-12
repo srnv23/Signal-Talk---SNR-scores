@@ -28,12 +28,7 @@
         // Add tooltips on hover
         $('.snr-score-item').hover(
             function() {
-                var $item = $(this);
-                var score = parseFloat($item.find('.snr-score-bar').data('score'));
-                var label = $item.find('.snr-label-text').text();
-                
-                // Optional: You can add custom tooltip logic here
-                $item.addClass('snr-score-hover');
+                $(this).addClass('snr-score-hover');
             },
             function() {
                 $(this).removeClass('snr-score-hover');
