@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNR Scores Visualizer - Demo</title>
+    <link rel="stylesheet" href="assets/css/snr-scores.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 40px 20px;
+        }
+        
+        .demo-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .demo-header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+        
+        .demo-header h1 {
+            font-size: 42px;
+            margin: 0 0 10px 0;
+        }
+        
+        .demo-header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        
+        .demo-section {
+            margin-bottom: 40px;
+        }
+        
+        .demo-section-title {
+            background: white;
+            padding: 15px 20px;
+            border-radius: 8px 8px 0 0;
+            font-size: 20px;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-container">
+        <div class="demo-header">
+            <h1>🎯 SNR Scores Visualizer</h1>
+            <p>Beautiful Signal-to-Noise Ratio Comparison for WordPress</p>
+        </div>
+        
+        <!-- Demo 1: All Four Scores -->
+        <div class="demo-section">
+            <div class="demo-section-title">Example 1: All Four Identities</div>
+            <div class="snr-scores-container">
+                <h3 class="snr-scores-title">Signal-to-Noise Ratio Scores</h3>
+                
+                <div class="snr-scores-wrapper">
+                    <div class="snr-score-item editorial">
+                        <div class="snr-score-label">
+                            <span class="snr-label-text">Editorial</span>
+                            <span class="snr-score-value">8.5/10</span>
+                        </div>
+                        <div class="snr-score-bar-container">
+                            <div class="snr-score-bar" data-score="8.5" style="width: 85%;">
+                                <div class="snr-score-bar-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="snr-score-item experts">
+                        <div class="snr-score-label">
+                            <span class="snr-label-text">Experts</span>
+                            <span class="snr-score-value">7.8/10</span>
+                        </div>
+                        <div class="snr-score-bar-container">
+                            <div class="snr-score-bar" data-score="7.8" style="width: 78%;">
+                                <div class="snr-score-bar-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="snr-score-item gai4">
+                        <div class="snr-score-label">
+                            <span class="snr-label-text">GAI-4 (LLMs)</span>
+                            <span class="snr-score-value">7.2/10</span>
+                        </div>
+                        <div class="snr-score-bar-container">
+                            <div class="snr-score-bar" data-score="7.2" style="width: 72%;">
+                                <div class="snr-score-bar-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="snr-score-item pollpulse">
+                        <div class="snr-score-label">
+                            <span class="snr-label-text">Poll Pulse</span>
+                            <span class="snr-score-value">9.1/10</span>
+                        </div>
+                        <div class="snr-score-bar-container">
+                            <div class="snr-score-bar" data-score="9.1" style="width: 91%;">
+                                <div class="snr-score-bar-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="snr-scores-legend">
+                    <span class="snr-legend-label">Score Range:</span>
+                    <span class="snr-legend-min">1 (Least)</span>
+                    <span class="snr-legend-max">10 (Maximum)</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Demo 2: Three Scores (without Experts) -->
+        <div class="demo-section">
+            <div class="demo-section-title">Example 2: Three Identities (without Experts)</div>
+            <div class="snr-scores-container">
+                <h3 class="snr-scores-title">Latest SNR Analysis</h3>
+                
+                <div class="snr-scores-wrapper">
+                    <div class="snr-score-item editorial">
+                        <div class="snr-score-label">
+                            <span class="snr-label-text">Editorial</span>
+                            <span class="snr-score-value">9.0/10</span>
+                        </div>
+                        <div class="snr-score-bar-container">
+                            <div class="snr-score-bar" data-score="9.0" style="width: 90%;">
+                                <div class="snr-score-bar-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="snr-score-item gai4">
+                        <div class="snr-score-label">
+                            <span class="snr-label-text">GAI-4 (LLMs)</span>
+                            <span class="snr-score-value">6.5/10</span>
+                        </div>
+                        <div class="snr-score-bar-container">
+                            <div class="snr-score-bar" data-score="6.5" style="width: 65%;">
+                                <div class="snr-score-bar-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="snr-score-item pollpulse">
+                        <div class="snr-score-label">
+                            <span class="snr-label-text">Poll Pulse</span>
+                            <span class="snr-score-value">8.5/10</span>
+                        </div>
+                        <div class="snr-score-bar-container">
+                            <div class="snr-score-bar" data-score="8.5" style="width: 85%;">
+                                <div class="snr-score-bar-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="snr-scores-legend">
+                    <span class="snr-legend-label">Score Range:</span>
+                    <span class="snr-legend-min">1 (Least)</span>
+                    <span class="snr-legend-max">10 (Maximum)</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Demo 3: Different Scores -->
+        <div class="demo-section">
+            <div class="demo-section-title">Example 3: Varying Performance Levels</div>
+            <div class="snr-scores-container">
+                <h3 class="snr-scores-title">Comparative Performance Analysis</h3>
+                
+                <div class="snr-scores-wrapper">
+                    <div class="snr-score-item editorial">
+                        <div class="snr-score-label">
+                            <span class="snr-label-text">Editorial</span>
+                            <span class="snr-score-value">6.0/10</span>
+                        </div>
+                        <div class="snr-score-bar-container">
+                            <div class="snr-score-bar" data-score="6.0" style="width: 60%;">
+                                <div class="snr-score-bar-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="snr-score-item experts">
+                        <div class="snr-score-label">
+                            <span class="snr-label-text">Experts</span>
+                            <span class="snr-score-value">9.5/10</span>
+                        </div>
+                        <div class="snr-score-bar-container">
+                            <div class="snr-score-bar" data-score="9.5" style="width: 95%;">
+                                <div class="snr-score-bar-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="snr-score-item gai4">
+                        <div class="snr-score-label">
+                            <span class="snr-label-text">GAI-4 (LLMs)</span>
+                            <span class="snr-score-value">4.5/10</span>
+                        </div>
+                        <div class="snr-score-bar-container">
+                            <div class="snr-score-bar" data-score="4.5" style="width: 45%;">
+                                <div class="snr-score-bar-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="snr-score-item pollpulse">
+                        <div class="snr-score-label">
+                            <span class="snr-label-text">Poll Pulse</span>
+                            <span class="snr-score-value">7.5/10</span>
+                        </div>
+                        <div class="snr-score-bar-container">
+                            <div class="snr-score-bar" data-score="7.5" style="width: 75%;">
+                                <div class="snr-score-bar-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="snr-scores-legend">
+                    <span class="snr-legend-label">Score Range:</span>
+                    <span class="snr-legend-min">1 (Least)</span>
+                    <span class="snr-legend-max">10 (Maximum)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" 
+            integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" 
+            crossorigin="anonymous"></script>
+    <script src="assets/js/snr-scores.js"></script>
+</body>
+</html>
